@@ -1,0 +1,11 @@
+# Ignore mock folders
+/mockQ3/
+/mockQ4/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual envs
+venv/
+.env/
